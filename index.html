@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amaury Froidville · Portfolio</title>
+  <meta name="description" content="Amaury Froidville, étudiant en développement d'applications à HELMo Guillemins, Liège. Dev & design.">
+  <meta name="theme-color" content="#F4F3EF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111111'/%3E%3Ctext x='8' y='44' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23F4F3EF'%3EAF%3C/text%3E%3Ccircle cx='52' cy='41' r='4' fill='%232C47F5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="pill-nav" aria-label="Navigation principale">
+      <a href="#top" class="pill-nav__logo" aria-label="Retour en haut">AF<span class="dot">.</span></a>
+      <a href="#parcours" class="pill-nav__link">Parcours</a>
+      <a href="#projets" class="pill-nav__link">Projets</a>
+      <a href="#contact" class="pill-nav__cta">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top" class="page">
+
+    <!-- Présentation (bento) -->
+    <section class="bento" aria-label="Présentation">
+
+      <div class="tile tile--white hero reveal">
+        <div class="eyebrow"><span class="eyebrow__dot"></span>Dev &amp; design · Liège</div>
+        <div class="hero__body">
+          <h1 class="display">Amaury<br>Froidville<span class="dot">.</span></h1>
+          <p class="hero__lead">Étudiant en développement d'applications à HELMo Guillemins, Liège. Je conçois des applications simples, utiles et bien construites.</p>
+        </div>
+      </div>
+
+      <div class="tile tile--white monogram reveal" aria-hidden="true">
+        <span class="monogram__text">AF<span class="dot">.</span></span>
+        <span class="monogram__frame"></span>
+      </div>
+
+      <div class="tile tile--accent award reveal">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>
+        <div>
+          <div class="award__title">Prix du meilleur projet étudiant</div>
+          <div class="award__sub">Hackathon Citizens of Wallonia · 2023</div>
+        </div>
+      </div>
+
+      <div class="tile tile--ink info reveal">
+        <div class="label label--light">BASÉ À</div>
+        <div>
+          <div class="info__big">Liège</div>
+          <div class="info__sub">Belgique</div>
+        </div>
+      </div>
+
+      <div class="tile tile--white info reveal">
+        <div class="label">EN CE MOMENT</div>
+        <div>
+          <div class="info__mid">Bachelier dev d'applications</div>
+          <div class="info__sub info__sub--muted">HELMo Guillemins, bloc 1</div>
+        </div>
+      </div>
+
+      <figure class="tile byd reveal">
+        <img src="assets/best-young-driver.jpg" alt="Amaury, à droite, avec son trophée Best Young Driver 2025" class="byd__img" loading="lazy" width="1600" height="1067">
+        <span class="byd__shade" aria-hidden="true"></span>
+        <span class="byd__credit">© RACB</span>
+        <figcaption class="byd__caption">
+          <span class="byd__rank">3<sup>e</sup></span>
+          <span>
+            <strong class="byd__title">Best Young Driver 2025</strong>
+            <span class="byd__sub">Finale internationale à Sarajevo, pour la Belgique.</span>
+          </span>
+        </figcaption>
+      </figure>
+
+      <div class="tile tile--white stack reveal">
+        <div class="chips">
+          <span class="label chips__label">DEV</span>
+          <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+        </div>
+        <div class="chips">
+          <span class="label chips__label">DESIGN</span>
+          <span class="chip">Figma</span><span class="chip">Photoshop</span><span class="chip">Illustration</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parcours (timeline) -->
+    <section id="parcours" class="section" aria-labelledby="t-parcours">
+      <div class="section__head">
+        <h2 id="t-parcours" class="h2">Parcours</h2>
+        <p class="label">Les moments qui comptent</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <div class="timeline__rail"><span class="node node--accent"></span><span class="line"></span></div>
+          <article class="card">
+            <time class="card__date" datetime="2023-03-11">11–12 mars 2023</time>
+            <h3 class="card__title">Lauréat au hackathon Citizens of Wallonia</h3>
+            <p class="card__text">À Charleroi, avec Token : prix du meilleur projet étudiant, en équipe de quatre.</p>
+          </article>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__rail"><span class="node node--ring"></span><span class="line"></span></div>
+          <article class="card">
+            <time class="card__date" datetime="2025-10">Oct. 2025</time>
+            <h3 class="card__title">3<sup>e</sup> au Best Young Driver</h3>
+            <p class="card__text">Sélectionné pour la Belgique par le RACB, podium de la finale à Sarajevo.</p>
+          </article>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__rail"><span class="node node--ring"></span><span class="line"></span></div>
+          <article class="card">
+            <time class="card__date" datetime="2026-06">Juin 2026</time>
+            <h3 class="card__title">CESS obtenu</h3>
+            <p class="card__text">Fin du secondaire à l'Institut Saint-Michel de Verviers.</p>
+          </article>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__rail"><span class="node node--ink"></span><span class="line line--fade"></span></div>
+          <article class="card card--ink">
+            <time class="card__date" datetime="2026-09">Sept. 2026 · aujourd'hui</time>
+            <h3 class="card__title">HELMo, développement d'applications</h3>
+            <p class="card__text">Bachelier à HELMo Guillemins, Liège.</p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projets (bento) -->
+    <section id="projets" class="section" aria-labelledby="t-projets">
+      <div class="section__head">
+        <h2 id="t-projets" class="h2">Projets</h2>
+        <p class="label">Sélection</p>
+      </div>
+
+      <div class="bento">
+        <article class="tile tile--white project-feature reveal">
+          <div class="project-feature__preview" aria-hidden="true">
+            <span class="project-feature__mark">La Croquerie<span class="dot">.</span></span>
+          </div>
+          <div class="project-feature__foot">
+            <div>
+              <div class="label">EN COURS</div>
+              <h3 class="project-feature__title">La Croquerie</h3>
+            </div>
+            <span class="badge">Bientôt</span>
+          </div>
+        </article>
+
+        <a href="https://github.com/amaury-fdv/token-hackathon-2023" class="tile tile--ink project-token reveal" target="_blank" rel="noopener">
+          <div class="project-token__meta">
+            <span class="label label--light">HACKATHON CITIZENS OF WALLONIA · 2023</span>
+            <span class="label label--light">Meilleur projet étudiant</span>
+          </div>
+          <div>
+            <h3 class="project-token__title">Token <span class="arrow">↗</span></h3>
+            <p class="project-token__text">Une monnaie virtuelle sans valeur marchande pour mettre en avant les associations de Verviers : un service rendu, un token reçu. Des tokens « suspendus » pour n'exclure personne. Fait en React.</p>
+          </div>
+        </a>
+
+        <a href="https://github.com/amaury-fdv" class="tile tile--stone small-link reveal" target="_blank" rel="noopener">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          <div>
+            <div class="small-link__title">Tout mon code <span class="arrow">↗</span></div>
+            <div class="small-link__sub">github.com/amaury-fdv</div>
+          </div>
+        </a>
+
+        <a href="#contact" class="tile tile--dashed small-link reveal">
+          <span class="label">PROCHAIN</span>
+          <div class="small-link__title">Votre projet ?</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact reveal" aria-labelledby="t-contact">
+      <h2 id="t-contact" class="display display--contact">Parlons-en<span class="dot">.</span></h2>
+      <div class="contact__actions">
+        <a href="mailto:amaury.froidville@gmail.com" class="btn btn--light">amaury.froidville@gmail.com</a>
+        <a href="https://github.com/amaury-fdv" class="btn btn--outline" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Amaury Froidville · Tous droits réservés</span>
+  </footer>
+
+</body>
+</html>
