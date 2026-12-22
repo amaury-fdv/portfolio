@@ -4,196 +4,113 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Amaury Froidville · Portfolio</title>
-  <meta name="description" content="Amaury Froidville, étudiant en développement d'applications à HELMo Guillemins, Liège. Dev & design.">
-  <meta name="theme-color" content="#F4F3EF">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111111'/%3E%3Ctext x='8' y='44' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23F4F3EF'%3EAF%3C/text%3E%3Ccircle cx='52' cy='41' r='4' fill='%232C47F5'/%3E%3C/svg%3E">
+  <meta name="description" content="Amaury Froidville, étudiant en développement d'applications à HELMo Guillemins, Liège.">
+  <meta name="theme-color" content="#9C0820">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%239C0820'/%3E%3Ctext x='9' y='44' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23FFFFFF'%3EAF%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@700;800&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-
-  <header class="site-header">
-    <nav class="pill-nav" aria-label="Navigation principale">
-      <a href="#top" class="pill-nav__logo" aria-label="Retour en haut">AF<span class="dot">.</span></a>
-      <a href="#parcours" class="pill-nav__link">Parcours</a>
-      <a href="#projets" class="pill-nav__link">Projets</a>
-      <a href="#contact" class="pill-nav__cta">Contact</a>
-    </nav>
-  </header>
-
-  <main id="top" class="page">
-
-    <!-- Présentation (bento) -->
-    <section class="bento" aria-label="Présentation">
-
-      <div class="tile tile--white hero reveal">
-        <div class="eyebrow"><span class="eyebrow__dot"></span>Dev &amp; design · Liège</div>
-        <div class="hero__body">
-          <h1 class="display">Amaury<br>Froidville<span class="dot">.</span></h1>
-          <p class="hero__lead">Étudiant en développement d'applications à HELMo Guillemins, Liège. Je conçois des applications simples, utiles et bien construites.</p>
-        </div>
-      </div>
-
-      <div class="tile tile--white monogram reveal" aria-hidden="true">
-        <span class="monogram__text">AF<span class="dot">.</span></span>
-        <span class="monogram__frame"></span>
-      </div>
-
-      <div class="tile tile--accent award reveal">
-        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>
-        <div>
-          <div class="award__title">Prix du meilleur projet étudiant</div>
-          <div class="award__sub">Hackathon Citizens of Wallonia · 2023</div>
-        </div>
-      </div>
-
-      <div class="tile tile--ink info reveal">
-        <div class="label label--light">BASÉ À</div>
-        <div>
-          <div class="info__big">Liège</div>
-          <div class="info__sub">Belgique</div>
-        </div>
-      </div>
-
-      <div class="tile tile--white info reveal">
-        <div class="label">EN CE MOMENT</div>
-        <div>
-          <div class="info__mid">Bachelier dev d'applications</div>
-          <div class="info__sub info__sub--muted">HELMo Guillemins, bloc 1</div>
-        </div>
-      </div>
-
-      <figure class="tile byd reveal">
-        <img src="assets/best-young-driver.jpg" alt="Amaury, à droite, avec son trophée Best Young Driver 2025" class="byd__img" loading="lazy" width="1600" height="1067">
-        <span class="byd__shade" aria-hidden="true"></span>
-        <span class="byd__credit">© RACB</span>
-        <figcaption class="byd__caption">
-          <span class="byd__rank">3<sup>e</sup></span>
-          <span>
-            <strong class="byd__title">Best Young Driver 2025</strong>
-            <span class="byd__sub">Finale internationale à Sarajevo, pour la Belgique.</span>
-          </span>
-        </figcaption>
-      </figure>
-
-      <div class="tile tile--white stack reveal">
-        <div class="chips">
-          <span class="label chips__label">DEV</span>
-          <span class="chip">React</span><span class="chip">Next.js</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
-        </div>
-        <div class="chips">
-          <span class="label chips__label">DESIGN</span>
-          <span class="chip">Figma</span><span class="chip">Photoshop</span><span class="chip">Illustration</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Parcours (timeline) -->
-    <section id="parcours" class="section" aria-labelledby="t-parcours">
-      <div class="section__head">
-        <h2 id="t-parcours" class="h2">Parcours</h2>
-        <p class="label">Les moments qui comptent</p>
-      </div>
-
-      <ol class="timeline">
-        <li class="timeline__item reveal">
-          <div class="timeline__rail"><span class="node node--accent"></span><span class="line"></span></div>
-          <article class="card">
-            <time class="card__date" datetime="2023-03-11">11–12 mars 2023</time>
-            <h3 class="card__title">Lauréat au hackathon Citizens of Wallonia</h3>
-            <p class="card__text">À Charleroi, avec Token : prix du meilleur projet étudiant, en équipe de quatre.</p>
-          </article>
-        </li>
-        <li class="timeline__item reveal">
-          <div class="timeline__rail"><span class="node node--ring"></span><span class="line"></span></div>
-          <article class="card">
-            <time class="card__date" datetime="2025-10">Oct. 2025</time>
-            <h3 class="card__title">3<sup>e</sup> au Best Young Driver</h3>
-            <p class="card__text">Sélectionné pour la Belgique par le RACB, podium de la finale à Sarajevo.</p>
-          </article>
-        </li>
-        <li class="timeline__item reveal">
-          <div class="timeline__rail"><span class="node node--ring"></span><span class="line"></span></div>
-          <article class="card">
-            <time class="card__date" datetime="2026-06">Juin 2026</time>
-            <h3 class="card__title">CESS obtenu</h3>
-            <p class="card__text">Fin du secondaire à l'Institut Saint-Michel de Verviers.</p>
-          </article>
-        </li>
-        <li class="timeline__item reveal">
-          <div class="timeline__rail"><span class="node node--ink"></span><span class="line line--fade"></span></div>
-          <article class="card card--ink">
-            <time class="card__date" datetime="2026-09">Sept. 2026 · aujourd'hui</time>
-            <h3 class="card__title">HELMo, développement d'applications</h3>
-            <p class="card__text">Bachelier à HELMo Guillemins, Liège.</p>
-          </article>
-        </li>
-      </ol>
-    </section>
-
-    <!-- Projets (bento) -->
-    <section id="projets" class="section" aria-labelledby="t-projets">
-      <div class="section__head">
-        <h2 id="t-projets" class="h2">Projets</h2>
-        <p class="label">Sélection</p>
-      </div>
-
-      <div class="bento">
-        <article class="tile tile--white project-feature reveal">
-          <div class="project-feature__preview" aria-hidden="true">
-            <span class="project-feature__mark">La Croquerie<span class="dot">.</span></span>
-          </div>
-          <div class="project-feature__foot">
-            <div>
-              <div class="label">EN COURS</div>
-              <h3 class="project-feature__title">La Croquerie</h3>
-            </div>
-            <span class="badge">Bientôt</span>
-          </div>
-        </article>
-
-        <a href="https://github.com/amaury-fdv/token-hackathon-2023" class="tile tile--ink project-token reveal" target="_blank" rel="noopener">
-          <div class="project-token__meta">
-            <span class="label label--light">HACKATHON CITIZENS OF WALLONIA · 2023</span>
-            <span class="label label--light">Meilleur projet étudiant</span>
-          </div>
-          <div>
-            <h3 class="project-token__title">Token <span class="arrow">↗</span></h3>
-            <p class="project-token__text">Une monnaie virtuelle sans valeur marchande pour mettre en avant les associations de Verviers : un service rendu, un token reçu. Des tokens « suspendus » pour n'exclure personne. Fait en React.</p>
-          </div>
-        </a>
-
-        <a href="https://github.com/amaury-fdv" class="tile tile--stone small-link reveal" target="_blank" rel="noopener">
-          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
-          <div>
-            <div class="small-link__title">Tout mon code <span class="arrow">↗</span></div>
-            <div class="small-link__sub">github.com/amaury-fdv</div>
-          </div>
-        </a>
-
-        <a href="#contact" class="tile tile--dashed small-link reveal">
-          <span class="label">PROCHAIN</span>
-          <div class="small-link__title">Votre projet ?</div>
-        </a>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="contact reveal" aria-labelledby="t-contact">
-      <h2 id="t-contact" class="display display--contact">Parlons-en<span class="dot">.</span></h2>
-      <div class="contact__actions">
-        <a href="mailto:amaury.froidville@gmail.com" class="btn btn--light">amaury.froidville@gmail.com</a>
-        <a href="https://github.com/amaury-fdv" class="btn btn--outline" target="_blank" rel="noopener">GitHub ↗</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <span>© 2026 Amaury Froidville · Tous droits réservés</span>
-  </footer>
-
+<div class="wrap" style="background: #FFFFFF; color: #111111; font-family: 'Funnel Sans', 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.45">
+<header style="position: sticky; top: 24px; z-index: 5; height: 0; display: flex; justify-content: center; pointer-events: none">
+<nav aria-label="Navigation principale" style="pointer-events: auto; height: 54px; box-sizing: border-box; display: flex; align-items: center; padding: 5px; background: #FFFFFF; border-radius: 999px; box-shadow: 0 6px 24px rgba(17,17,17,0.16); font-size: 15px; font-weight: 500; white-space: nowrap">
+<a href="#top" aria-label="Retour en haut" style="font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 17px; line-height: 44px; padding: 0 14px; text-decoration: none">AF</a>
+<a href="#parcours" style="line-height: 44px; padding: 0 12px; text-decoration: none">Parcours</a>
+<a href="#projets" style="line-height: 44px; padding: 0 12px; text-decoration: none">Projets</a>
+<a href="#contact" style="line-height: 44px; padding: 0 18px; text-decoration: none; background: #111111; color: #FFFFFF; border-radius: 999px">Contact</a>
+</nav>
+</header>
+<main id="top" style="display: flex; flex-direction: column; gap: 12px">
+<section class="g" aria-label="Présentation">
+<div class="t s8 hero" style="background: var(--accent); color: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; padding-top: 96px">
+<p style="margin: 0; max-width: 480px; font-size: 22px; line-height: 1.35; font-weight: 500">Étudiant en développement d'applications à HELMo Guillemins, Liège. Je conçois des applications simples, utiles et bien construites.</p>
+<h1 class="name" style="margin: 0 0 0 -0.04em; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; line-height: 0.93; letter-spacing: -0.045em">Amaury<br>Froidville</h1>
+</div>
+<figure class="t s4 photo" style="margin: 0; background: #111111; color: #FFFFFF; display: flex; align-items: flex-end">
+<img src="assets/amaury.jpg" alt="Amaury Froidville avec son trophée de 3e au Best Young Driver 2025" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 0%">
+<span style="position: absolute; inset: 55% 0 0 0; background: linear-gradient(180deg, rgba(17,17,17,0), rgba(17,17,17,0.94) 62%)"></span>
+<span style="position: absolute; top: 20px; right: 20px; font-size: 13px; background: #111111; padding: 4px 10px; border-radius: 999px">© RACB</span>
+<figcaption style="position: relative">
+<strong style="display: block; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 30px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em">3<sup style="font-size: 0.55em; line-height: 0">e</sup> au Best Young Driver 2025</strong>
+<span style="display: block; margin-top: 6px; font-size: 16px">Finale internationale à Sarajevo, pour la Belgique.</span>
+</figcaption>
+</figure>
+<div class="t s4 low" style="background: #111111; color: #FFFFFF; min-height: 340px; display: flex; flex-direction: column; justify-content: space-between; gap: 40px">
+<svg aria-hidden="true" width="64" height="64" viewBox="0 0 64 64"><path d="M16 6h32v18a16 16 0 0 1-32 0z" fill="#FFC21A"/><path d="M32 6h16v18a16 16 0 0 1-16 16z" fill="#C98F00"/><path d="M16 11H6v5a11 11 0 0 0 11 11M48 11h10v5a11 11 0 0 1-11 11" fill="none" stroke="#FFC21A" stroke-width="4"/><path d="M29 38h6v12h-6zM18 50h28v8H18z" fill="#FFC21A"/></svg>
+<div>
+<h2 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 34px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em">Prix du meilleur projet étudiant</h2>
+<p style="margin: 10px 0 0; font-size: 16px">Hackathon Citizens of Wallonia, 2023</p>
+</div>
+</div>
+<div class="t s8 auto" style="background: #F1F1F1; min-height: 340px">
+<h2 style="margin: 0; max-width: 420px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 34px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em">Bachelier en développement d'applications</h2>
+<p style="margin: 10px 0 0; font-size: 16px; color: #3D3D40">HELMo Guillemins, bloc 1<br>Liège, Belgique</p>
+<svg class="gare" role="img" aria-label="Dessin de la gare de Liège-Guillemins" viewBox="0 0 900 254" fill="none" stroke="#111111"><path d="M0 252.0 L20 250.8 L40 248.4 L60 245.2 L80 241.3 L100 236.9 L120 232.1 L140 226.9 L160 221.6 L180 216.1 L200 210.6 L220 205.1 L240 199.8 L260 194.6 L280 189.8 L300 185.3 L320 181.2 L340 177.6 L360 174.5 L380 172.0 L400 170.0 L420 168.7 L440 168.1 L460 168.1 L480 168.7 L500 170.0 L520 172.0 L540 174.5 L560 177.6 L580 181.2 L600 185.3 L620 189.8 L640 194.6 L660 199.8 L680 205.1 L700 210.6 L720 216.1 L740 221.6 L760 226.9 L780 232.1 L800 236.9 L820 241.3 L840 245.2 L860 248.4 L880 250.8 L900 252.0M0 252.0 L20 250.6 L40 247.9 L60 244.2 L80 239.8 L100 234.8 L120 229.2 L140 223.4 L160 217.2 L180 211.0 L200 204.7 L220 198.4 L240 192.3 L260 186.4 L280 180.9 L300 175.7 L320 171.1 L340 166.9 L360 163.4 L380 160.5 L400 158.3 L420 156.8 L440 156.1 L460 156.1 L480 156.8 L500 158.3 L520 160.5 L540 163.4 L560 166.9 L580 171.1 L600 175.7 L620 180.9 L640 186.4 L660 192.3 L680 198.4 L700 204.7 L720 211.0 L740 217.2 L760 223.4 L780 229.2 L800 234.8 L820 239.8 L840 244.2 L860 247.9 L880 250.6 L900 252.0M0 252.0 L20 250.5 L40 247.4 L60 243.2 L80 238.3 L100 232.6 L120 226.4 L140 219.8 L160 212.9 L180 205.8 L200 198.7 L220 191.7 L240 184.8 L260 178.2 L280 172.0 L300 166.2 L320 160.9 L340 156.3 L360 152.3 L380 149.1 L400 146.6 L420 144.9 L440 144.1 L460 144.1 L480 144.9 L500 146.6 L520 149.1 L540 152.3 L560 156.3 L580 160.9 L600 166.2 L620 172.0 L640 178.2 L660 184.8 L680 191.7 L700 198.7 L720 205.8 L740 212.9 L760 219.8 L780 226.4 L800 232.6 L820 238.3 L840 243.2 L860 247.4 L880 250.5 L900 252.0M0 252.0 L20 250.3 L40 246.9 L60 242.3 L80 236.7 L100 230.4 L120 223.5 L140 216.2 L160 208.6 L180 200.7 L200 192.8 L220 185.0 L240 177.4 L260 170.0 L280 163.1 L300 156.7 L320 150.8 L340 145.7 L360 141.3 L380 137.7 L400 134.9 L420 133.1 L440 132.1 L460 132.1 L480 133.1 L500 134.9 L520 137.7 L540 141.3 L560 145.7 L580 150.8 L600 156.7 L620 163.1 L640 170.0 L660 177.4 L680 185.0 L700 192.8 L720 200.7 L740 208.6 L760 216.2 L780 223.5 L800 230.4 L820 236.7 L840 242.3 L860 246.9 L880 250.3 L900 252.0M0 252.0 L20 250.1 L40 246.4 L60 241.3 L80 235.2 L100 228.3 L120 220.7 L140 212.6 L160 204.2 L180 195.6 L200 186.9 L220 178.3 L240 169.9 L260 161.8 L280 154.2 L300 147.1 L320 140.7 L340 135.0 L360 130.2 L380 126.2 L400 123.2 L420 121.2 L440 120.1 L460 120.1 L480 121.2 L500 123.2 L520 126.2 L540 130.2 L560 135.0 L580 140.7 L600 147.1 L620 154.2 L640 161.8 L660 169.9 L680 178.3 L700 186.9 L720 195.6 L740 204.2 L760 212.6 L780 220.7 L800 228.3 L820 235.2 L840 241.3 L860 246.4 L880 250.1 L900 252.0M0 252.0 L20 250.0 L40 245.9 L60 240.3 L80 233.7 L100 226.1 L120 217.9 L140 209.1 L160 199.9 L180 190.5 L200 181.0 L220 171.6 L240 162.4 L260 153.6 L280 145.3 L300 137.6 L320 130.6 L340 124.4 L360 119.1 L380 114.8 L400 111.5 L420 109.3 L440 108.1 L460 108.1 L480 109.3 L500 111.5 L520 114.8 L540 119.1 L560 124.4 L580 130.6 L600 137.6 L620 145.3 L640 153.6 L660 162.4 L680 171.6 L700 181.0 L720 190.5 L740 199.9 L760 209.1 L780 217.9 L800 226.1 L820 233.7 L840 240.3 L860 245.9 L880 250.0 L900 252.0M0 252.0 L20 249.8 L40 245.4 L60 239.4 L80 232.2 L100 224.0 L120 215.0 L140 205.5 L160 195.5 L180 185.3 L200 175.1 L220 164.9 L240 155.0 L260 145.4 L280 136.4 L300 128.1 L320 120.5 L340 113.8 L360 108.0 L380 103.3 L400 99.8 L420 97.4 L440 96.2 L460 96.2 L480 97.4 L500 99.8 L520 103.3 L540 108.0 L560 113.8 L580 120.5 L600 128.1 L620 136.4 L640 145.4 L660 155.0 L680 164.9 L700 175.1 L720 185.3 L740 195.5 L760 205.5 L780 215.0 L800 224.0 L820 232.2 L840 239.4 L860 245.4 L880 249.8 L900 252.0M0 252.0 L20 249.6 L40 244.8 L60 238.4 L80 230.6 L100 221.8 L120 212.2 L140 201.9 L160 191.2 L180 180.2 L200 169.2 L220 158.2 L240 147.5 L260 137.2 L280 127.5 L300 118.5 L320 110.4 L340 103.1 L360 97.0 L380 91.9 L400 88.1 L420 85.5 L440 84.2 L460 84.2 L480 85.5 L500 88.1 L520 91.9 L540 97.0 L560 103.1 L580 110.4 L600 118.5 L620 127.5 L640 137.2 L660 147.5 L680 158.2 L700 169.2 L720 180.2 L740 191.2 L760 201.9 L780 212.2 L800 221.8 L820 230.6 L840 238.4 L860 244.8 L880 249.6 L900 252.0M0 252.0 L20 249.5 L40 244.3 L60 237.4 L80 229.1 L100 219.7 L120 209.3 L140 198.3 L160 186.8 L180 175.1 L200 163.2 L220 151.5 L240 140.1 L260 129.1 L280 118.7 L300 109.0 L320 100.2 L340 92.5 L360 85.9 L380 80.5 L400 76.4 L420 73.6 L440 72.2 L460 72.2 L480 73.6 L500 76.4 L520 80.5 L540 85.9 L560 92.5 L580 100.2 L600 109.0 L620 118.7 L640 129.1 L660 140.1 L680 151.5 L700 163.2 L720 175.1 L740 186.8 L760 198.3 L780 209.3 L800 219.7 L820 229.1 L840 237.4 L860 244.3 L880 249.5 L900 252.0M0 252.0 L20 249.3 L40 243.8 L60 236.4 L80 227.6 L100 217.5 L120 206.5 L140 194.7 L160 182.5 L180 170.0 L200 157.3 L220 144.8 L240 132.6 L260 120.9 L280 109.8 L300 99.5 L320 90.1 L340 81.9 L360 74.8 L380 69.0 L400 64.6 L420 61.7 L440 60.2 L460 60.2 L480 61.7 L500 64.6 L520 69.0 L540 74.8 L560 81.9 L580 90.1 L600 99.5 L620 109.8 L640 120.9 L660 132.6 L680 144.8 L700 157.3 L720 170.0 L740 182.5 L760 194.7 L780 206.5 L800 217.5 L820 227.6 L840 236.4 L860 243.8 L880 249.3 L900 252.0M0 252.0 L20 249.1 L40 243.3 L60 235.5 L80 226.0 L100 215.3 L120 203.6 L140 191.2 L160 178.1 L180 164.8 L200 151.4 L220 138.1 L240 125.1 L260 112.7 L280 100.9 L300 89.9 L320 80.0 L340 71.2 L360 63.7 L380 57.6 L400 52.9 L420 49.8 L440 48.2 L460 48.2 L480 49.8 L500 52.9 L520 57.6 L540 63.7 L560 71.2 L580 80.0 L600 89.9 L620 100.9 L640 112.7 L660 125.1 L680 138.1 L700 151.4 L720 164.8 L740 178.1 L760 191.2 L780 203.6 L800 215.3 L820 226.0 L840 235.5 L860 243.3 L880 249.1 L900 252.0M0 252.0 L20 249.0 L40 242.8 L60 234.5 L80 224.5 L100 213.2 L120 200.8 L140 187.6 L160 173.8 L180 159.7 L200 145.5 L220 131.4 L240 117.7 L260 104.5 L280 92.0 L300 80.4 L320 69.9 L340 60.6 L360 52.7 L380 46.2 L400 41.2 L420 37.9 L440 36.2 L460 36.2 L480 37.9 L500 41.2 L520 46.2 L540 52.7 L560 60.6 L580 69.9 L600 80.4 L620 92.0 L640 104.5 L660 117.7 L680 131.4 L700 145.5 L720 159.7 L740 173.8 L760 187.6 L780 200.8 L800 213.2 L820 224.5 L840 234.5 L860 242.8 L880 249.0 L900 252.0M0 252.0 L20 248.8 L40 242.3 L60 233.5 L80 223.0 L100 211.0 L120 197.9 L140 184.0 L160 169.5 L180 154.6 L200 139.6 L220 124.7 L240 110.2 L260 96.3 L280 83.1 L300 70.9 L320 59.8 L340 50.0 L360 41.6 L380 34.7 L400 29.5 L420 26.0 L440 24.2 L460 24.2 L480 26.0 L500 29.5 L520 34.7 L540 41.6 L560 50.0 L580 59.8 L600 70.9 L620 83.1 L640 96.3 L660 110.2 L680 124.7 L700 139.6 L720 154.6 L740 169.5 L760 184.0 L780 197.9 L800 211.0 L820 223.0 L840 233.5 L860 242.3 L880 248.8 L900 252.0" stroke-width="2.5"/><path d="M0 252.0 L20 248.6 L40 241.8 L60 232.6 L80 221.5 L100 208.9 L120 195.1 L140 180.4 L160 165.1 L180 149.4 L200 133.7 L220 118.0 L240 102.7 L260 88.1 L280 74.2 L300 61.3 L320 49.7 L340 39.3 L360 30.5 L380 23.3 L400 17.8 L420 14.1 L440 12.2 L460 12.2 L480 14.1 L500 17.8 L520 23.3 L540 30.5 L560 39.3 L580 49.7 L600 61.3 L620 74.2 L640 88.1 L660 102.7 L680 118.0 L700 133.7 L720 149.4 L740 165.1 L760 180.4 L780 195.1 L800 208.9 L820 221.5 L840 232.6 L860 241.8 L880 248.6 L900 252.0" stroke-width="6"/><path d="M0 252.0 L20 251.0 L40 248.9 L60 246.2 L80 242.8 L100 239.1 L120 234.9 L140 230.5 L160 225.9 L180 221.2 L200 216.5 L220 211.8 L240 207.2 L260 202.8 L280 198.7 L300 194.8 L320 191.3 L340 188.2 L360 185.6 L380 183.4 L400 181.7 L420 180.6 L440 180.1 L460 180.1 L480 180.6 L500 181.7 L520 183.4 L540 185.6 L560 188.2 L580 191.3 L600 194.8 L620 198.7 L640 202.8 L660 207.2 L680 211.8 L700 216.5 L720 221.2 L740 225.9 L760 230.5 L780 234.9 L800 239.1 L820 242.8 L840 246.2 L860 248.9 L880 251.0 L900 252.0" stroke-width="6"/><path d="M0 252H900" stroke-width="4"/></svg>
+</div>
+<div class="t s12 stack" style="background: #F1F1F1; display: grid; grid-template-columns: 5fr 3fr; gap: 32px">
+<div><h2 style="margin: 0 0 8px; font-size: 16px; font-weight: 500; color: #55555A">Dev</h2><p style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 40px; line-height: 1.12; font-weight: 700; letter-spacing: -0.025em">React, Next.js, HTML, CSS, JavaScript</p></div>
+<div><h2 style="margin: 0 0 8px; font-size: 16px; font-weight: 500; color: #55555A">Design</h2><p style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 40px; line-height: 1.12; font-weight: 700; letter-spacing: -0.025em">Figma, Photoshop, Illustration</p></div>
+</div>
+</section>
+<section id="parcours" aria-labelledby="v2-parcours" style="scroll-margin-top: 40px; padding-top: 72px">
+<h2 id="v2-parcours" class="h2" style="margin: 0 0 28px 8px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; line-height: 1; letter-spacing: -0.035em">Parcours</h2>
+<div class="t" style="background: #F1F1F1">
+<ol class="tl">
+<li class="l" style="left: 4.8%; height: 384px">
+<div style="font-size: 15px; font-weight: 500; color: #55555A">11 et 12 mars 2023</div>
+<h3 style="margin: 2px 0 4px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -0.015em">Lauréat au hackathon Citizens of Wallonia</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #3D3D40">À Charleroi, avec Token : prix du meilleur projet étudiant, en équipe de quatre.</p>
+</li>
+<li class="r" style="right: 30.5%; height: 138px">
+<div style="font-size: 15px; font-weight: 500; color: #55555A">Octobre 2025</div>
+<h3 style="margin: 2px 0 4px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -0.015em">3<sup style="font-size: 0.6em; line-height: 0">e</sup> au Best Young Driver</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #3D3D40">Sélectionné pour la Belgique par le RACB, podium de la finale à Sarajevo.</p>
+</li>
+<li class="r" style="right: 13.5%; height: 261px">
+<div style="font-size: 15px; font-weight: 500; color: #55555A">Juin 2026</div>
+<h3 style="margin: 2px 0 4px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -0.015em">CESS obtenu</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #3D3D40">Fin du secondaire à l'Institut Saint-Michel de Verviers.</p>
+</li>
+<li class="r" style="right: 7.5%; border-color: var(--accent); height: 384px">
+<div style="font-size: 15px; font-weight: 500; color: var(--accent)">Depuis septembre 2026</div>
+<h3 style="margin: 2px 0 4px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -0.015em">HELMo, développement d&#39;applications</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.4; color: #3D3D40">Bachelier à HELMo Guillemins, Liège.</p>
+</li>
+<li class="axis" aria-hidden="true" style="left: 0; bottom: 0; width: 100%; height: 44px"><span style="position: absolute; left: 0; right: 0; bottom: 41px; height: 3px; background: #111111"></span><span style="position: absolute; left: 92.4%; right: 0; bottom: 38px; height: 9px; background: var(--accent)"></span><span style="position: absolute; left: 0%; bottom: 0; font-size: 15px; font-weight: 500; color: #55555A">2023</span><span style="position: absolute; left: 0%; bottom: 30px; width: 2px; height: 12px; background: #111111"></span><span style="position: absolute; left: 25%; bottom: 0; font-size: 15px; font-weight: 500; color: #55555A">2024</span><span style="position: absolute; left: 25%; bottom: 30px; width: 2px; height: 12px; background: #111111"></span><span style="position: absolute; left: 50%; bottom: 0; font-size: 15px; font-weight: 500; color: #55555A">2025</span><span style="position: absolute; left: 50%; bottom: 30px; width: 2px; height: 12px; background: #111111"></span><span style="position: absolute; left: 75%; bottom: 0; font-size: 15px; font-weight: 500; color: #55555A">2026</span><span style="position: absolute; left: 75%; bottom: 30px; width: 2px; height: 12px; background: #111111"></span></li>
+</ol>
+</div>
+</section>
+<section id="projets" aria-labelledby="v2-projets" style="scroll-margin-top: 40px; padding-top: 72px">
+<h2 id="v2-projets" class="h2" style="margin: 0 0 28px 8px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; line-height: 1; letter-spacing: -0.035em">Projets</h2>
+<div class="g">
+<a target="_blank" rel="noopener" href="https://github.com/amaury-fdv/token-hackathon-2023" class="t s7" style="background: #111111; color: #FFFFFF; text-decoration: none; min-height: 480px; display: flex; flex-direction: column; justify-content: flex-end">
+<svg class="tok" role="img" aria-label="Une pile de tokens et un token suspendu à un fil" viewBox="0 0 340 440"><g class="swing"><path d="M170 -20V92" stroke="#FFFFFF" stroke-width="2"/><circle cx="176" cy="154" r="62" fill="#C98F00"/><circle cx="170" cy="154" r="62" fill="#FFC21A"/><circle cx="170" cy="154" r="46" fill="none" stroke="#C98F00" stroke-width="4"/><path d="M148 136h44M170 136v42" stroke="#111111" stroke-width="10"/></g><path d="M80 386v22a90 26 0 0 0 180 0v-22z" fill="#C9C9C9"/><ellipse cx="170" cy="386" rx="90" ry="26" fill="#FFFFFF"/><ellipse cx="170" cy="386" rx="62" ry="17" fill="none" stroke="#C9C9C9" stroke-width="4"/><path d="M80 360v22a90 26 0 0 0 180 0v-22z" fill="#C9C9C9"/><ellipse cx="170" cy="360" rx="90" ry="26" fill="#FFFFFF"/><ellipse cx="170" cy="360" rx="62" ry="17" fill="none" stroke="#C9C9C9" stroke-width="4"/><path d="M80 334v22a90 26 0 0 0 180 0v-22z" fill="#C9C9C9"/><ellipse cx="170" cy="334" rx="90" ry="26" fill="#FFFFFF"/><ellipse cx="170" cy="334" rx="62" ry="17" fill="none" stroke="#C9C9C9" stroke-width="4"/><path d="M80 308v22a90 26 0 0 0 180 0v-22z" fill="#C9C9C9"/><ellipse cx="170" cy="308" rx="90" ry="26" fill="#FFFFFF"/><ellipse cx="170" cy="308" rx="62" ry="17" fill="none" stroke="#C9C9C9" stroke-width="4"/></svg>
+<div class="tokt">
+<h3 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 72px; line-height: 1; font-weight: 800; letter-spacing: -0.035em">Token ↗</h3>
+<p style="margin: 14px 0 0; font-size: 17px; line-height: 1.45">Une monnaie virtuelle sans valeur marchande pour mettre en avant les associations de Verviers : un service rendu, un token reçu. Des tokens «&nbsp;suspendus&nbsp;» pour n'exclure personne.</p>
+<p style="margin: 14px 0 0; font-size: 15px; color: #CFCFCF">Fait en React, meilleur projet étudiant au hackathon Citizens of Wallonia 2023</p>
+</div>
+</a>
+<article class="t s5" style="background: #FFC21A; border-top-right-radius: 0; min-height: 400px; display: flex; flex-direction: column; justify-content: space-between; gap: 60px">
+<svg aria-hidden="true" width="190" height="170" viewBox="0 0 190 170" style="position: absolute; top: -2px; right: -2px" fill="#FFFFFF"><rect x="130" width="60" height="100"/><circle cx="150" cy="10" r="62"/><circle cx="72" cy="0" r="40"/><circle cx="176" cy="92" r="46"/><circle cx="118" cy="58" r="34"/></svg>
+<span style="align-self: flex-start; font-size: 16px; font-weight: 500; background: #111111; color: #FFFFFF; padding: 6px 14px; border-radius: 999px">Bientôt</span>
+<h3 class="croq" style="margin: 0 0 0 -0.03em; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; line-height: 0.86; font-weight: 800; letter-spacing: -0.045em">La<br>Croquerie</h3>
+</article>
+<a target="_blank" rel="noopener" href="https://github.com/amaury-fdv" class="t s12 gh" style="background: #F1F1F1; text-decoration: none; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-size: 40px; font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 32px"><span>Tout mon code</span><span>github.com/amaury-fdv ↗</span></a>
+</div>
+</section>
+<section id="contact" aria-labelledby="v2-contact" class="t" style="margin-top: 72px; scroll-margin-top: 40px; background: var(--accent); color: #FFFFFF; display: flex; flex-direction: column; gap: 72px">
+<h2 id="v2-contact" class="big" style="margin: 0 0 0 -0.03em; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; line-height: 0.9; font-weight: 800; letter-spacing: -0.045em">Parlons-en.</h2>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="mailto:amaury.froidville@gmail.com" class="mail" style="color: #FFFFFF; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; line-height: 1.5; letter-spacing: -0.02em; text-decoration-thickness: 2px; text-underline-offset: 0.18em; overflow-wrap: anywhere">amaury.froidville@gmail.com</a>
+<a target="_blank" rel="noopener" href="https://github.com/amaury-fdv" style="background: #FFFFFF; color: #111111; text-decoration: none; font-weight: 600; padding: 14px 24px; border-radius: 999px">GitHub ↗</a>
+</div>
+</section>
+</main>
+<footer style="padding: 24px 8px 12px; font-size: 14px; color: #55555A">© 2026 Amaury Froidville · Tous droits réservés</footer>
+</div>
 </body>
 </html>
