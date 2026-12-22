@@ -1,33 +1,237 @@
 /* Amaury Froidville · Portfolio v2 */
-:root{--accent:#9C0820}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#FFFFFF}
-a{color:#111111}a:hover{color:#55555A}
-.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
-.t{border-radius:24px;padding:32px;box-sizing:border-box;min-width:0;position:relative;overflow:hidden}
-.s4{grid-column:span 4}.s5{grid-column:span 5}.s7{grid-column:span 7}.s8{grid-column:span 8}.s12{grid-column:span 12}
-.hero{min-height:680px}.name{font-size:clamp(96px,15cqw,258px)}.h2{font-size:64px}
-.gare{position:absolute;right:32px;bottom:0;width:62%;display:block}
-.tok{position:absolute;right:20px;top:0;height:100%;width:auto}.tokt{max-width:52%}
-.croq{font-size:clamp(72px,7.6cqw,124px)}.big{font-size:clamp(88px,11cqw,184px)}.mail{font-size:clamp(28px,3.2cqw,52px)}
-.tl{list-style:none;margin:0;padding:0;position:relative;height:440px}
-.tl li{position:absolute;bottom:44px;width:400px;box-sizing:border-box}
-.tl .l{border-left:3px solid #111111;padding-left:18px}.tl .r{border-right:3px solid #111111;padding-right:18px;text-align:right}
-.swing{transform-origin:170px 0;animation:sw 5s ease-in-out infinite alternate}@keyframes sw{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
-@media (prefers-reduced-motion:reduce){.swing{animation:none}}
-@media (max-width:940px){
-.s4,.s5,.s7,.s8{grid-column:span 12}.t{padding:24px}
-.hero{min-height:520px}.name{font-size:20.5cqw}.h2{font-size:44px}
-.photo{min-height:540px}.low{min-height:240px !important}.auto{min-height:0 !important}.gare{position:static;width:100%;margin:12px 0 -24px}
-.tok{position:static;display:block;width:240px;height:auto;margin:-24px auto 0}.tokt{max-width:none}
-.croq{font-size:18cqw}.big{font-size:15.5cqw;white-space:nowrap}.mail{font-size:22px}
-.axis{display:none}.tl{height:auto}.tl li{position:relative;left:auto !important;right:auto !important;height:auto !important;width:auto;bottom:auto}
-.tl .l,.tl .r{text-align:left;border:0;border-left:3px solid #111111;padding:0 0 36px 20px}.tl li:first-child{padding-bottom:96px}.tl li:last-child{padding-bottom:0;border-color:#111111}
-.stack{grid-template-columns:minmax(0,1fr) !important}.stack p{font-size:32px !important}.gh{font-size:26px !important}
+:root {
+  --accent: #9c0820;
 }
-.wrap{max-width:1440px;margin:0 auto;padding:12px;container-type:inline-size}
-@media (min-width:941px){.wrap{padding:24px clamp(32px,6cqw,120px)}}
-nav a.is-active{background:#F1F1F1;border-radius:999px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #ffffff;
+}
+a {
+  color: #111111;
+}
+a:hover {
+  color: #55555a;
+}
+.g {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 12px;
+}
+.t {
+  border-radius: 24px;
+  padding: 32px;
+  box-sizing: border-box;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+.s4 {
+  grid-column: span 4;
+}
+.s5 {
+  grid-column: span 5;
+}
+.s7 {
+  grid-column: span 7;
+}
+.s8 {
+  grid-column: span 8;
+}
+.s12 {
+  grid-column: span 12;
+}
+.hero {
+  min-height: 680px;
+}
+.name {
+  font-size: clamp(96px, 15cqw, 258px);
+}
+.h2 {
+  font-size: 64px;
+}
+.gare {
+  position: absolute;
+  right: 32px;
+  bottom: 0;
+  width: 62%;
+  display: block;
+}
+.tok {
+  position: absolute;
+  right: 20px;
+  top: 0;
+  height: 100%;
+  width: auto;
+}
+.tokt {
+  max-width: 52%;
+}
+.croq {
+  font-size: clamp(72px, 7.6cqw, 124px);
+}
+.big {
+  font-size: clamp(88px, 11cqw, 184px);
+}
+.mail {
+  font-size: clamp(28px, 3.2cqw, 52px);
+}
+.tl {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  height: 440px;
+}
+.tl li {
+  position: absolute;
+  bottom: 44px;
+  width: 400px;
+  box-sizing: border-box;
+}
+.tl .l {
+  border-left: 3px solid #111111;
+  padding-left: 18px;
+}
+.tl .r {
+  border-right: 3px solid #111111;
+  padding-right: 18px;
+  text-align: right;
+}
+.swing {
+  transform-origin: 170px 0;
+  animation: sw 5s ease-in-out infinite alternate;
+}
+@keyframes sw {
+  from {
+    transform: rotate(-4deg);
+  }
+  to {
+    transform: rotate(4deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .swing {
+    animation: none;
+  }
+}
+@media (max-width: 940px) {
+  .s4,
+  .s5,
+  .s7,
+  .s8 {
+    grid-column: span 12;
+  }
+  .t {
+    padding: 24px;
+  }
+  .hero {
+    min-height: 520px;
+  }
+  .name {
+    font-size: 20.5cqw;
+  }
+  .h2 {
+    font-size: 44px;
+  }
+  .photo {
+    min-height: 540px;
+  }
+  .low {
+    min-height: 240px !important;
+  }
+  .auto {
+    min-height: 0 !important;
+  }
+  .gare {
+    position: static;
+    width: 100%;
+    margin: 12px 0 -24px;
+  }
+  .tok {
+    position: static;
+    display: block;
+    width: 240px;
+    height: auto;
+    margin: -24px auto 0;
+  }
+  .tokt {
+    max-width: none;
+  }
+  .croq {
+    font-size: 18cqw;
+  }
+  .big {
+    font-size: 15.5cqw;
+    white-space: nowrap;
+  }
+  .mail {
+    font-size: 22px;
+  }
+  .axis {
+    display: none;
+  }
+  .tl {
+    height: auto;
+  }
+  .tl li {
+    position: relative;
+    left: auto !important;
+    right: auto !important;
+    height: auto !important;
+    width: auto;
+    bottom: auto;
+  }
+  .tl .l,
+  .tl .r {
+    text-align: left;
+    border: 0;
+    border-left: 3px solid #111111;
+    padding: 0 0 36px 20px;
+  }
+  .tl li:first-child {
+    padding-bottom: 96px;
+  }
+  .tl li:last-child {
+    padding-bottom: 0;
+    border-color: #111111;
+  }
+  .stack {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .stack p {
+    font-size: 32px !important;
+  }
+  .gh {
+    font-size: 26px !important;
+  }
+}
+.wrap {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 12px;
+  container-type: inline-size;
+}
+@media (min-width: 941px) {
+  .wrap {
+    padding: 24px clamp(32px, 6cqw, 120px);
+  }
+}
+nav a.is-active {
+  background: #f1f1f1;
+  border-radius: 999px;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
